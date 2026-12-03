@@ -1,0 +1,81 @@
+name: "Bug 反馈 / Bug Report"
+description: "报告界面异常、崩溃、开机自启或性能问题 / Report a bug, UI glitch, or crash"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先搜索是否已有相同 Issue。  
+        **隐私提醒**：请勿在截图或日志中暴露你的个人隐私文件、激活码或 API 密钥。
+
+  - type: input
+    id: version
+    attributes:
+      label: "栖桌版本 / Qizhuo Version"
+      description: "可在「整理中心 → 关于」页面查看"
+      placeholder: "例如：1.0.0 或 0.3.112-local.104"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: channel
+    attributes:
+      label: "发行版本 / Distribution Channel"
+      options:
+        - "Steam 版 (Steam)"
+        - "独立官网 / 爱发电版 (Standalone)"
+        - "测试版 / 预览版 (Beta / Preview)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: "Windows 系统版本 / Windows Version"
+      options:
+        - "Windows 11"
+        - "Windows 10"
+        - "其他 (Other)"
+    validations:
+      required: true
+
+  - type: input
+    id: display
+    attributes:
+      label: "显示器与缩放（可选）/ Display & Scaling (Optional)"
+      placeholder: "例如：双屏 2560x1440 125% + 1920x1080 100%"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "问题描述 / What Happened?"
+      description: "请清晰描述你遇到的异常现象"
+      placeholder: "例如：折叠文件夹分区后滚动滚轮，偶尔没有切换下一页…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤 / Steps to Reproduce"
+      description: "越具体越方便我们快速定位"
+      value: |
+        1. 打开栖桌…
+        2. 点击或操作…
+        3. 观察到异常…
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "期望表现 / Expected Behavior"
+      placeholder: "正常情况下应该怎样表现？"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "相关日志或截图（可选）/ Logs or Screenshots (Optional)"
+      description: "可将脱敏后的 %LOCALAPPDATA%\\Qizhuo\\qizhuo.log 关键片段或截图粘贴到下方"
+      render: text

@@ -1,0 +1,48 @@
+name: "功能建议 / Feature Request"
+description: "提出新功能、交互改进或主题建议 / Suggest a new feature or UX improvement"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出任何能让栖桌更顺手、更克制、更好用的想法！
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "所属模块 / Area"
+      options:
+        - "桌面分区与图标交互 (Desktop Boxes & Icons)"
+        - "一键整理与自动收纳 (Auto-Organize & Rules)"
+        - "壁纸中心与沉浸式桌面 (Wallpapers & Immersive Mode)"
+        - "本地书房与阅读体验 (Study & E-Book Reader)"
+        - "外观主题与多语言 (Themes & Localization)"
+        - "性能、启动速度与多显示器 (Performance & Multi-Monitor)"
+        - "可选扩展包 / DLC (Optional Extensions)"
+        - "其他 (Other)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "使用场景与痛点 / Use Case & Problem"
+      description: "你在什么日常使用场景下遇到了不便？"
+      placeholder: "例如：多屏办公时，我希望主副屏分别记住各自一套分区布局…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "你期望的实现方式 / Proposed Solution"
+      description: "描述你理想中的交互或设置项"
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: "补充参考（可选）/ Additional Context (Optional)"
+      description: "可贴上示意图或类似软件的参考体验"
